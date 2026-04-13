@@ -54,6 +54,16 @@ body {
   margin: 0;
 }
 
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+#app-header {
+  width: 100%;
+  box-sizing: border-box;
+}
+
 #root {
   width: 1126px;
   max-width: 100%;
