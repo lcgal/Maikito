@@ -9,6 +9,15 @@ function App() {
 
   return (
     <>
+      <header className="top-menu" aria-label="Main navigation">
+        <a className="menu-button" href="#center">
+          Home
+        </a>
+        <a className="menu-button" href="#contact">
+          Contact
+        </a>
+      </header>
+
       <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
@@ -53,7 +62,7 @@ function App() {
             </li>
           </ul>
         </div>
-        <div id="social">
+        <div id="contact">
           <svg className="icon" role="presentation" aria-hidden="true">
             <use href="/icons.svg#social-icon"></use>
           </svg>
